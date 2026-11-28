@@ -1,0 +1,5 @@
+app.name=ZenPoint
+app.db.name=zenpoint
+app.db.mysql_path=C\:/Program Files/MySQL/MySQL Server 8.0/bin/mysql
+app.db.mysqldump_path=C\:/Program Files/MySQL/MySQL Server 8.0/bin/mysqldump
+app.db.backup_path=
