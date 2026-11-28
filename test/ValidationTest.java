@@ -82,7 +82,7 @@ public class ValidationTest {
     // passswords
     @Test
     public void testValidPassword() {
-        assertTrue("Pass21@".matches(Validation.PASSWORD.Validate()));
+        assertTrue("Pass2021@".matches(Validation.PASSWORD.Validate()));
     }
     @Test
     public void testInvalidPassword_noSpecialChar() {
@@ -91,5 +91,9 @@ public class ValidationTest {
     @Test
     public void testInvalidPassword_allLowercase() {
         assertFalse("password".matches(Validation.PASSWORD.Validate()));
+    }
+    @Test
+    public void testInvalidPassword_tooShort() {
+        assertFalse("Pass21@".matches(Validation.PASSWORD.Validate()));
     }
 }

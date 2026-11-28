@@ -17,7 +17,7 @@ public enum Validation {
   PASSWORD(){
       @Override
       public String Validate(){
-          return "^.*(?=.{4,})(?=..*[0-9])(?=.*[a-z])(?=.*[A-Z])(?=.*[@#$%^&+=]).*$";
+          return "^.*(?=.{8,})(?=.*[0-9])(?=.*[a-z])(?=.*[A-Z])(?=.*[@#$%^&+=]).*$";
       }
   },
   PRICE(){

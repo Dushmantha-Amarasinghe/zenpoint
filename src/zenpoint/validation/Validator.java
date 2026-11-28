@@ -55,7 +55,7 @@ public class Validator {
                     JOptionPane.WARNING_MESSAGE);
             return false;
         }else if(!value.matches(Validation.QUANTITY.Validate())){
-            JOptionPane.showMessageDialog(null, "Enter valid qunatity",
+            JOptionPane.showMessageDialog(null, "Enter valid quantity",
                     "Quantity validation",
                     JOptionPane.WARNING_MESSAGE);
             return false;
@@ -87,7 +87,7 @@ public class Validator {
                     +"At least one uppercase \n"
                     +"A special character \n"
                     +"At least one digit. \n"
-                    +"The password must be greater than 4 and less than 8 characters",
+                    +"At least 8 characters",
                     "Password validation",
                     JOptionPane.WARNING_MESSAGE);
             return false;
