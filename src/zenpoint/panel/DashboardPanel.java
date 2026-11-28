@@ -174,11 +174,6 @@ public class DashboardPanel extends javax.swing.JPanel {
                 BorderFactory.createLineBorder(new Color(230, 230, 230)),
                 BorderFactory.createEmptyBorder(15, 15, 15, 15)
         ));
-        card.putClientProperty(FlatClientProperties.STYLE, "arc:20;"
-                + "padding:10; "
-                + "background:#FFFFFF; "
-                + "borderColor:#E6E6E6;"
-        );
 
         // Title label
         JLabel titleLabel = new JLabel(title);
@@ -304,7 +299,7 @@ public class DashboardPanel extends javax.swing.JPanel {
                 {null, null, null, null, null}
             },
             new String [] {
-                "Stock ID", "Barcode", "Product Name", "Qunatity", "Supplier"
+                "Stock ID", "Barcode", "Product Name", "Quantity", "Supplier"
             }
         ) {
             Class[] types = new Class [] {
@@ -328,7 +323,7 @@ public class DashboardPanel extends javax.swing.JPanel {
         }
 
         jLabel2.setFont(new java.awt.Font("Segoe UI", 0, 18)); // NOI18N
-        jLabel2.setText("Most buy Products");
+        jLabel2.setText("Best Selling Products");
 
         MostBuyTable.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {

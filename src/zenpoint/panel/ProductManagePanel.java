@@ -104,11 +104,6 @@ public class ProductManagePanel extends javax.swing.JPanel {
                 BorderFactory.createLineBorder(new Color(230, 230, 230)),
                 BorderFactory.createEmptyBorder(15, 15, 15, 15)));
 
-        card.putClientProperty(FlatClientProperties.STYLE, "arc:20;"
-                + "padding:10;"
-                + "background:#FFFFFF;"
-                + "borderColor:#E6E6E6;");
-
         JLabel titleLabel = new JLabel(title);
         titleLabel.setFont(LoadFont.loadExo2(14, "bold"));
         titleLabel.setForeground(new Color(100, 100, 100));
