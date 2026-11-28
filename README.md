@@ -10,11 +10,23 @@ A point-of-sale desktop app for small shops, built with Java Swing and MySQL. Ca
 ![JUnit](https://img.shields.io/badge/JUnit-25A162?logo=junit5&logoColor=white)
 ![NetBeans](https://img.shields.io/badge/Apache_NetBeans-1B6AC6?logo=apachenetbeanside&logoColor=white)
 
+## Screenshots
+
+![Dashboard](docs/dashboard.png)
+
+![Billing](docs/billing.png)
+
+![Stock](docs/stock.png)
+
+![Reports](docs/reports.png)
+
+The screenshots use made up sample data.
+
 ## What it does
 
 - Billing: find a product by barcode, build the bill, take the payment, print the receipt, stock goes down automatically
 - Products with categories and brands, stock with buy and sell price, suppliers
-- Users with three roles, passwords stored as salted PBKDF2 hashes
+- Users with three roles, passwords stored as salted PBKDF2 hashes, new passwords need at least 8 characters with upper and lower case, a digit and a special character
 - Dashboard: revenue and profit against last month, customers today against yesterday, low stock list, ten best sellers
 - Reports for products, stock, users and sales (today or this month)
 - Database backup and restore from the settings page
